@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TMNT Fighter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gameContainer">
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+    <canvas id="pipCanvas" width="160" height="120"></canvas>
+
+    <!-- HUD elements -->
+    <div id="hud">
+      <span id="score">Score: 0</span>
+      <span id="wave">Wave: 1</span>
+      <span id="healthBar">Health: ██████████</span>
+      <span id="combo" style="display:none;"></span>
+    </div>
+
+    <!-- Screen overlays -->
+    <div id="titleScreen" class="screen-overlay">
+      <h1>TMNT FIGHTER</h1>
+      <p>Press SPACE or SWIPE to start</p>
+      <p class="instructions">Use hand gestures or keyboard to fight</p>
+    </div>
+
+    <div id="pauseScreen" class="screen-overlay" style="display:none;">
+      <h2>PAUSED</h2>
+      <p>Press ESC to resume</p>
+    </div>
+
+    <div id="gameOverScreen" class="screen-overlay" style="display:none;">
+      <h1>GAME OVER</h1>
+      <p id="finalScore">Score: 0</p>
+      <p id="gameOverTally"></p>
+      <p>Press SPACE or SWIPE to restart</p>
+    </div>
+
+    <div id="cameraBanner" style="display:none;">
+      Camera not available — using keyboard controls.
+    </div>
+
+    <div id="gestureIndicator"></div>
+  </div>
+
+  <!-- MediaPipe CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision/wasm/vision_bundle.js"
+          crossorigin="anonymous"></script>
+
+  <!-- Hand tracker -->
+  <script src="hand-tracker.js"></script>
+  <!-- Game engine -->
+  <script src="game.js"></script>
+</body>
+</html>

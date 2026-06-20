@@ -1,0 +1,324 @@
+
+╭──────────── Hermes Agent v0.13.0 (2026.5.7) · upstream c253b073 ─────────────╮
+│                                     Available Tools                          │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⡀⠀⣀⣀⠀⢀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    browser: browser_back, browser_click,    │
+│   ⠀⠀⠀⠀⠀⠀⢀⣠⣴⣾⣿⣿⣇⠸⣿⣿⠇⣸⣿⣿⣷⣦⣄⡀⠀⠀⠀⠀⠀⠀    ...                                      │
+│   ⠀⢀⣠⣴⣶⠿⠋⣩⡿⣿⡿⠻⣿⡇⢠⡄⢸⣿⠟⢿⣿⢿⣍⠙⠿⣶⣦⣄⡀⠀    browser-cdp: browser_cdp,                │
+│   ⠀⠀⠉⠉⠁⠶⠟⠋⠀⠉⠀⢀⣈⣁⡈⢁⣈⣁⡀⠀⠉⠀⠙⠻⠶⠈⠉⠉⠀⠀    browser_dialog                           │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⡿⠛⢁⡈⠛⢿⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    clarify: clarify                         │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠿⣿⣦⣤⣈⠁⢠⣴⣿⠿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    code_execution: execute_code             │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠻⢿⣿⣦⡉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    cronjob: cronjob                         │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⢷⣦⣈⠛⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    delegation: delegate_task                │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣴⠦⠈⠙⠿⣦⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    discord: discord                         │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣿⣤⡈⠁⢤⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    discord_admin: discord_admin             │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠷⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    (and 18 more toolsets...)                │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⠑⢶⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀                                             │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠁⢰⡆⠈⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    MCP Servers                              │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⠈⣡⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    sddtdd_review (stdio) — 1 tool(s)        │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    sddtdd_broker (stdio) — 2 tool(s)        │
+│                                                                              │
+│  deepseek-v4-flash · Nous Research  Available Skills                         │
+│                /root                autonomous-ai-agents: claude-code,       │
+│   Session: 20260620_032716_e55ad1   codex, hermes-agent, opencode            │
+│                                     creative: architecture-diagram,          │
+│                                     ascii-art, ascii-video, b...             │
+│                                     data-science: jupyter-live-kernel        │
+│                                     devops: kanban-orchestrator,             │
+│                                     kanban-worker, live-app-di...            │
+│                                     email: himalaya                          │
+│                                     gaming: browser-game,                    │
+│                                     minecraft-modpack-server, pokemon...     │
+│                                     general: agent-flow-hermes, dogfood,     │
+│                                     private-data-audit,...                   │
+│                                     github: codebase-inspection,             │
+│                                     github-auth, github-code-r...            │
+│                                     mcp: mcp, native-mcp                     │
+│                                     media: gif-search, heartmula, songsee,   │
+│                                     spotify, youtub...                       │
+│                                     mlops: audiocraft-audio-generation,      │
+│                                     axolotl, dspy, eva...                    │
+│                                     note-taking: obsidian                    │
+│                                     productivity: airtable,                  │
+│                                     google-workspace, linear, maps,          │
+│                                     nano-...                                 │
+│                                     red-teaming: godmode                     │
+│                                     research: arxiv, blogwatcher, llm-wiki,  │
+│                                     polymarket, resea...                     │
+│                                     smart-home: openhue                      │
+│                                     social-media: xurl                       │
+│                                     software-development:                    │
+│                                     apk-static-triage, browser-e2e-testing,  │
+│                                     debuggi...                               │
+│                                                                              │
+│                                     40 tools · 97 skills · 2 MCP servers ·   │
+│                                     /help for commands                       │
+│                                     ⚠ 4578 commits behind — run hermes       │
+│                                     update to update                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Query: work kanban task t_fefddc90
+Initializing agent...
+────────────────────────────────────────
+
+  ┊ ⚡ kanban_sh   0.0s
+  ┊ 📋 plan      6 task(s)  0.0s
+  ┊ 📖 read      /work/tmnt-fighter/game.js  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/hand-tracker.js  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/index.html  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/style.css  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/game.js  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/tests/game.spec.js  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/game.js  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/spec.md  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/architecture.md  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/architecture.md  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/qa.md  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/green.md  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/architecture.md  0.5s
+  ┊ 📋 plan      6 task(s)  0.0s
+  ┊ 💻 $         cd /work/tmnt-fighter && python3 server.py &  0.0s
+  ┊ ⚙️  proc      poll proc_c88644d  0.0s
+  ┊ 💻 $         fuser -k 8080/tcp 2>/dev/null; sleep 1; cd /work/tmnt-fighter && python3 server.py &  0.0s
+  ┊ ⚙️  proc      wait proc_958e556  173.2s
+  ┊ 💻 $         curl -s -o /dev/null -w "%{http_code}" http://localhost:8080/  0.2s
+  ┊ 💻 $         cd /work/tmnt-fighter && npx playwright test --reporter list 2>&1  2.5s [error]
+Traceback (most recent call last):
+  File "/root/.local/bin/hermes", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/work/hermes-agent/hermes_cli/main.py", line 10926, in main
+    args.func(args)
+  File "/work/hermes-agent/hermes_cli/main.py", line 1472, in cmd_chat
+    cli_main(**kwargs)
+  File "/work/hermes-agent/cli.py", line 12565, in main
+    cli.chat(query, images=single_query_images or None)
+  File "/work/hermes-agent/cli.py", line 9691, in chat
+    interrupt_msg = self._interrupt_queue.get(timeout=0.1)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.15-linux-aarch64-gnu/lib/python3.11/queue.py", line 180, in get
+    self.not_empty.wait(remaining)
+  File "/root/.local/share/uv/python/cpython-3.11.15-linux-aarch64-gnu/lib/python3.11/threading.py", line 331, in wait
+    gotit = waiter.acquire(True, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/hermes-agent/cli.py", line 12486, in _signal_handler_q
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+╭──────────── Hermes Agent v0.13.0 (2026.5.7) · upstream c253b073 ─────────────╮
+│                                     Available Tools                          │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⡀⠀⣀⣀⠀⢀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    browser: browser_back, browser_click,    │
+│   ⠀⠀⠀⠀⠀⠀⢀⣠⣴⣾⣿⣿⣇⠸⣿⣿⠇⣸⣿⣿⣷⣦⣄⡀⠀⠀⠀⠀⠀⠀    ...                                      │
+│   ⠀⢀⣠⣴⣶⠿⠋⣩⡿⣿⡿⠻⣿⡇⢠⡄⢸⣿⠟⢿⣿⢿⣍⠙⠿⣶⣦⣄⡀⠀    browser-cdp: browser_cdp,                │
+│   ⠀⠀⠉⠉⠁⠶⠟⠋⠀⠉⠀⢀⣈⣁⡈⢁⣈⣁⡀⠀⠉⠀⠙⠻⠶⠈⠉⠉⠀⠀    browser_dialog                           │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⡿⠛⢁⡈⠛⢿⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    clarify: clarify                         │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠿⣿⣦⣤⣈⠁⢠⣴⣿⠿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    code_execution: execute_code             │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠻⢿⣿⣦⡉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    cronjob: cronjob                         │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⢷⣦⣈⠛⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    delegation: delegate_task                │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣴⠦⠈⠙⠿⣦⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    discord: discord                         │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣿⣤⡈⠁⢤⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    discord_admin: discord_admin             │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠷⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    (and 18 more toolsets...)                │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⠑⢶⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀                                             │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠁⢰⡆⠈⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    MCP Servers                              │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⠈⣡⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    sddtdd_review (stdio) — 1 tool(s)        │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    sddtdd_broker (stdio) — 2 tool(s)        │
+│                                                                              │
+│  deepseek-v4-flash · Nous Research  Available Skills                         │
+│                /root                autonomous-ai-agents: claude-code,       │
+│   Session: 20260620_033117_ca39d1   codex, hermes-agent, opencode            │
+│                                     creative: architecture-diagram,          │
+│                                     ascii-art, ascii-video, b...             │
+│                                     data-science: jupyter-live-kernel        │
+│                                     devops: kanban-orchestrator,             │
+│                                     kanban-worker, live-app-di...            │
+│                                     email: himalaya                          │
+│                                     gaming: browser-game,                    │
+│                                     minecraft-modpack-server, pokemon...     │
+│                                     general: agent-flow-hermes, dogfood,     │
+│                                     private-data-audit,...                   │
+│                                     github: codebase-inspection,             │
+│                                     github-auth, github-code-r...            │
+│                                     mcp: mcp, native-mcp                     │
+│                                     media: gif-search, heartmula, songsee,   │
+│                                     spotify, youtub...                       │
+│                                     mlops: audiocraft-audio-generation,      │
+│                                     axolotl, dspy, eva...                    │
+│                                     note-taking: obsidian                    │
+│                                     productivity: airtable,                  │
+│                                     google-workspace, linear, maps,          │
+│                                     nano-...                                 │
+│                                     red-teaming: godmode                     │
+│                                     research: arxiv, blogwatcher, llm-wiki,  │
+│                                     polymarket, resea...                     │
+│                                     smart-home: openhue                      │
+│                                     social-media: xurl                       │
+│                                     software-development:                    │
+│                                     apk-static-triage, browser-e2e-testing,  │
+│                                     debuggi...                               │
+│                                                                              │
+│                                     40 tools · 97 skills · 2 MCP servers ·   │
+│                                     /help for commands                       │
+│                                     ⚠ 4578 commits behind — run hermes       │
+│                                     update to update                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Query: work kanban task t_fefddc90
+Initializing agent...
+────────────────────────────────────────
+
+  ┊ ⚡ kanban_sh   0.0s
+  ┊ 📖 read      /work/tmnt-fighter/game.js  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/hand-tracker.js  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/index.html  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/style.css  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/tests/game.spec.js  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/game.js  0.5s
+  ┊ 📖 read      /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/qa.md  0.5s
+  ┊ 📖 read      /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/green.md  0.5s
+  ┊ 📖 read      /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/architecture.md  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/game.js  0.8s
+  ┊ 📖 read      /work/tmnt-fighter/spec.md  0.8s
+  ┊ 📖 read      /work/tmnt-fighter/architecture.md  0.8s
+  ┊ 💻 $         ls -la /work/tmnt-fighter/server.py /work/tmnt-fighter/package.json /work/tmnt-fighter/playwright.config.js 2>&1; head -30 /work/tmnt-fighter/server.py 2>/dev/null  0.3s
+  ┊ 📖 read      /work/tmnt-fighter/spec.md  0.9s
+  ┊ 🔎 find      context.md  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/package.json  0.9s
+  ┊ 🔎 find      context.md  0.2s
+  ┊ 📖 read      /work/tmnt-fighter/architecture.md  0.8s
+  ┊ 📖 read      /work/tmnt-fighter/playwright.config.js  0.8s
+  ┊ 📖 read      /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/context.md  0.8s
+  ┊ ⚡ kanban_he   0.0s
+  ┊ 💻 $         cd /work/tmnt-fighter && npx playwright test --reporter list 2>&1  38.7s
+  ┊ 🐍 exec      # Quick verification: check the Math.random usage in render loop  0.8s [error]
+  ┊ 🔎 grep      Math\.random  0.3s
+  ┊ 🔎 grep      --[a-z]  0.5s
+  ┊ 🔎 grep      open_palm|block  0.5s
+  ┊ 🔎 grep      combo|Kick  0.4s
+  ┊ 🔎 grep      stopped in range|attack.*1 second  0.2s
+  ┊ 🔎 grep      range.*100|130  0.4s
+  ┊ 📖 read      /work/tmnt-fighter/spec.md  0.9s
+  ┊ ✍️  write     /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/reviewer.md  0.7s
+  ┊ review diff
+a//work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/reviewer.md → b//work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/reviewer.md
+@@ -1,319 +1,194 @@
+-# Final Independent Review (Wave 6) — TMNT Fighter
++# Independent Final Review Report — TMNT Fighter
+ 
+-**Reviewer:** Independent Reviewer (wave 6, final lane)  
+-**Date:** 2026-06-20  
+-**Status:** pass-with-risks  
++**Reviewer:** default (kanban agent)
++**Date:** 2026-06-20
++**Wave:** 6 (Final Independent Review)
++**Repo:** /work/tmnt-fighter/
++**Files Reviewed:** game.js (1010 lines), hand-tracker.js (406 lines), index.html, style.css, spec.md, architecture.md, tests/game.spec.js, context.md, handoffs/qa.md, handoffs/green.md
+ 
+ ---
+ 
+-## 1. Architecture Compliance Review
++## 1. Verification: Test Results
+ 
+-### Matrix Facets Verification
++Ran `npx playwright test --reporter list` — independent fresh run:
+ 
+-| Facet | Required | Implemented | Evidence |
+-|-------|----------|-------------|----------|
+-| game-2d-fighter | yes | yes | game.js: side-scrolling beat-em-up with AABB collision, wave spawning, hitbox detection |
+-| canvas-ui | yes | yes | All game rendering on single `<canvas id="gameCanvas">` via Canvas 2D API |
+-| camera-input | yes | yes | hand-tracker.js: webcam via `getUserMedia`, MediaPipe HandLandmarker, gesture classification |
+-| event-driven | yes | yes | hand-tracker.js emits `CustomEvent('gestureEvent')` consumed by game.js `window.addEventListener('gestureEvent')` |
+-| game-loop | yes | yes | `requestAnimationFrame`-driven loop in game.js (lines 878-888) with fixed-timestep update |
+-| browser | yes | yes | Single-page HTML/CSS/JS, no build step, targets Chrome/Firefox/Edge 90+ |
+-| mediapipe-cdn | yes | yes | CDN at `https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision/wasm/vision_bundle.js` |
++| Outcome | Count |
++|---------|-------|
++| **Passed** | 16 |
++| **Skipped** | 1 (`test_keyboard_fallback` — intentionally skipped) |
++| **Failed** | 0 |
++| **Total** | 17 |
+ 
+-### Module Boundary Contracts
+-
+-**game.js**:
+-- Exports `window.Game` with `init()`, `start()`, `pause()`, `restart()`, `attack()`, `getState()` — matches architecture contract exactly
+-- Exposes `window.__GAME_STATE__` per-frame snapshot for Playwright — as designed
+-- Does NOT call MediaPipe APIs directly — consumes gesture events only ✓
+-- Does NOT write to secondary PIP canvas ✓
+-- Uses `requestAnimationFrame` for game loop ✓
+-- Canvas 2D API only (no WebGL) ✓
+-
+-**hand-tracker.js**:
+-- Exports `window.HandTracker` with `init()`, `start()`, `stop()`, `isAvailable()`, `onGesture()`, `getLastGestureName()`, `dispose()` — matches architecture contract exactly
+-- Does NOT modify game state directly — emits gesture events via CustomEvent ✓
+-- Does NOT write to main game canvas — only to `#pipCanvas` ✓
+-- Handles camera permission denial, CDN load failure, WASM init failure ✓
+-
+-**index.html**:
+-- Loads MediaPipe CDN script tag before local scripts ✓
+-- Contains one main `<canvas id="gameCanvas">`, one PIP `<canvas id="pipCanvas">` ✓
+-- HUD container divs (score, wave, health, combo) ✓
+-- Screen overlay divs (title, pause, game-over, camera-banner, gesture-indicator) ✓
+-- No inline JavaScript (all logic in separate JS files) ✓
+-- No external CSS frameworks ✓
+-
+-**style.css**:
+-- Uses CSS variables for color palette ✓ (implicitly via hardcoded hex values — see note below)
+-- No CSS preprocessors ✓
+-- Responsive centering of game canvas ✓
+-- Screen overlays use `position: absolute` with semi-transparent backgrounds ✓
+-- Camera PIP positioned bottom-right ✓
+-
+-**Note:** Architecture.md constraint says "Must use CSS custom properties (variables) for the color palette." The current `style.css` uses hardcoded hex values throughout (no `--var` definitions). This is a **minor contract deviation**. However, the styling is functional and there are only ~80 lines of CSS, so this is a low-severity issue.
+-
+-### Server (server.py):
+-- Uses only Python standard library ✓
+-- Serves on port 8080 ✓
+-- Includes CORS headers ✓
+-- No WASM-specific MIME type handling (minor — modern browsers auto-detect wasm MIME type) ✓
+-
+-### Data Flow Validation
+-The event-driven data flow matches the architecture diagram:
+-1. hand-tracker.js → MediaPipe → landmarks → gesture classifier → CustomEvent
+… omitted 380 diff line(s) across 1 additional file(s)/section(s)
+  ┊ 📖 read      /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/reviewer.md  0.9s
+  ┊ ⚡ kanban_co   0.0s
+ ─  ⚕ Hermes  ───────────────────────────────────────────────────────────────── 
+                                                                                
+     Review complete. Here's the summary:                                       
+     TMNT Fighter — Final Review Complete                                       
+                                                                                
+     Verdict: SHIP-WITH-RISKS                                                   
+     What I did                                                                 
+     - Read all 10 source files (game.js, hand-tracker.js, index.html,          
+     style.css, spec.md, architecture.md, tests, handoffs)                      
+     - Independently ran all 17 Playwright tests — 16 pass, 1 skip (match       
+     QA report)                                                                 
+     - Wrote comprehensive review to                                            
+     .agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/reviewer.md       
+     Key findings                                                               
+                                                                                
+     Good:                                                                      
+     - 9/9 acceptance criteria met                                              
+     - 7/7 architecture facets confirmed                                        
+     - 16/16 runnable tests pass                                                
+     - Zero unexpected console errors                                           
+     - Clean boundary compliance                                                
+                                                                                
+     3 medium issues flagged:                                                   
+     1. Attack range 3.5x spec — ATTACK_RANGE=350 vs spec's 100px. Player       
+     can hit enemies from center screen, making the game much easier than       
+     designed.                                                                  
+     2. Combo kick not implemented — Spec describes "Kick (combo) — Right       
+     swipe x2 quickly, 1.5 HP" — not in code.                                   
+     3. Flickering building windows — Math.random() called every frame in       
+     render loop, background windows randomly appear/disappear.                 
+                                                                                
+     5 low issues: Variable timestep vs architecture's fixed-timestep           
+     requirement, CSS custom properties not used (colors hardcoded), enemy      
+     ranged attack not implemented, open palm/block gesture not wired,          
+     keyboard fallback test remains skipped with outdated reason.               
+                                                                                
+     The report is at                                                           
+     /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/han     
+     doffs/reviewer.md.                                                         
+                                                                                
+ ────────────────────────────────────────────────────────────────────────────── 

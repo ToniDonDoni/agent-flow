@@ -1,0 +1,314 @@
+
+╭──────────── Hermes Agent v0.13.0 (2026.5.7) · upstream 8cf7df86 ─────────────╮
+│                                     Available Tools                          │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⡀⠀⣀⣀⠀⢀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    browser: browser_back, browser_click,    │
+│   ⠀⠀⠀⠀⠀⠀⢀⣠⣴⣾⣿⣿⣇⠸⣿⣿⠇⣸⣿⣿⣷⣦⣄⡀⠀⠀⠀⠀⠀⠀    ...                                      │
+│   ⠀⢀⣠⣴⣶⠿⠋⣩⡿⣿⡿⠻⣿⡇⢠⡄⢸⣿⠟⢿⣿⢿⣍⠙⠿⣶⣦⣄⡀⠀    browser-cdp: browser_cdp,                │
+│   ⠀⠀⠉⠉⠁⠶⠟⠋⠀⠉⠀⢀⣈⣁⡈⢁⣈⣁⡀⠀⠉⠀⠙⠻⠶⠈⠉⠉⠀⠀    browser_dialog                           │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⡿⠛⢁⡈⠛⢿⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    clarify: clarify                         │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠿⣿⣦⣤⣈⠁⢠⣴⣿⠿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    code_execution: execute_code             │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠻⢿⣿⣦⡉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    cronjob: cronjob                         │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⢷⣦⣈⠛⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    delegation: delegate_task                │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣴⠦⠈⠙⠿⣦⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    discord: discord                         │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣿⣤⡈⠁⢤⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    discord_admin: discord_admin             │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠷⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    (and 18 more toolsets...)                │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⠑⢶⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀                                             │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠁⢰⡆⠈⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    MCP Servers                              │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⠈⣡⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    sddtdd_review (stdio) — 1 tool(s)        │
+│   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    sddtdd_broker (stdio) — 2 tool(s)        │
+│                                                                              │
+│  deepseek-v4-flash · Nous Research  Available Skills                         │
+│                /root                autonomous-ai-agents: claude-code,       │
+│   Session: 20260620_032216_47552a   codex, hermes-agent, opencode            │
+│                                     creative: architecture-diagram,          │
+│                                     ascii-art, ascii-video, b...             │
+│                                     data-science: jupyter-live-kernel        │
+│                                     devops: kanban-orchestrator,             │
+│                                     kanban-worker, live-app-di...            │
+│                                     email: himalaya                          │
+│                                     gaming: browser-game,                    │
+│                                     minecraft-modpack-server, pokemon...     │
+│                                     general: agent-flow-hermes, dogfood,     │
+│                                     private-data-audit,...                   │
+│                                     github: codebase-inspection,             │
+│                                     github-auth, github-code-r...            │
+│                                     mcp: mcp, native-mcp                     │
+│                                     media: gif-search, heartmula, songsee,   │
+│                                     spotify, youtub...                       │
+│                                     mlops: audiocraft-audio-generation,      │
+│                                     axolotl, dspy, eva...                    │
+│                                     note-taking: obsidian                    │
+│                                     productivity: airtable,                  │
+│                                     google-workspace, linear, maps,          │
+│                                     nano-...                                 │
+│                                     red-teaming: godmode                     │
+│                                     research: arxiv, blogwatcher, llm-wiki,  │
+│                                     polymarket, resea...                     │
+│                                     smart-home: openhue                      │
+│                                     social-media: xurl                       │
+│                                     software-development:                    │
+│                                     apk-static-triage, browser-e2e-testing,  │
+│                                     debuggi...                               │
+│                                                                              │
+│                                     40 tools · 97 skills · 2 MCP servers ·   │
+│                                     /help for commands                       │
+│                                     ⚠ 4578 commits behind — run hermes       │
+│                                     update to update                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Query: work kanban task t_11d1cb7f
+Initializing agent...
+────────────────────────────────────────
+
+  ┊ ⚡ kanban_sh   0.0s
+  ┊ 📋 plan      4 task(s)  0.0s
+  ┊ 📖 read      /work/tmnt-fighter/game.js  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/hand-tracker.js  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/index.html  0.8s
+  ┊ 📖 read      /work/tmnt-fighter/tests/game.spec.js  0.5s
+  ┊ 📖 read      /work/tmnt-fighter/spec.md  0.5s
+  ┊ 📖 read      /work/tmnt-fighter/architecture.md  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/game.js  0.5s
+  ┊ 📖 read      /work/tmnt-fighter/style.css  0.9s
+  ┊ 📖 read      /work/tmnt-fighter/server.py  0.7s
+  ┊ 📖 read      /work/tmnt-fighter/game.js  0.9s
+  ┊ 📋 plan      4 task(s)  0.0s
+  ┊ 💻 $         curl -s -o /dev/null -w "%{http_code}" http://localhost:8080/ 2>/dev/null || echo "not_running"  0.3s
+  ┊ 💻 $         cd /work/tmnt-fighter && npx playwright --version 2>/dev/null || echo "not_installed"  1.0s
+  ┊ 💻 $         curl -s http://localhost:8080/index.html | head -5  0.3s
+  ┊ 💻 $         cd /work/tmnt-fighter && npx playwright test --reporter list 2>&1  38.5s
+  ┊ 🌐 navigate  localhost:8080  3.6s [error]
+  ┊ 💻 $         cd /work/tmnt-fighter && node -e "
+const { chromium } = require('playwright');
+(async () => {
+  const browser = await chromium.launch();
+  const page = await browser.newPage();
+
+  // Capture console messages
+  const consoleMsgs = [];
+  page.on('console', msg => {
+    if (msg.type() === 'error' || msg.type() === 'warn') {
+      consoleMsgs.push({type: msg.type(), text: msg.text()});
+    }
+  });
+  page.on('pageerror', err => {
+    consoleMsgs.push({type: 'pageerror', text: err.message});
+  });
+
+  await page.goto('http://localhost:8080/', {waitUntil: 'domcontentloaded'});
+  await page.waitForTimeout(1000);
+
+  // Check __GAME_STATE__
+  const state = await page.evaluate(() => window.__GAME_STATE__);
+  console.log('=== __GAME_STATE__ ===');
+  console.log(JSON.stringify(state, null, 2));
+
+  // Check Game API
+  const hasGameAPI = await page.evaluate(() => typeof window.Game !== 'undefined');
+  console.log('\\n=== Game API available:', hasGameAPI);
+
+  // Start the game and check state transition
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(500);
+
+  const playingState = await page.evaluate(() => window.__GAME_STATE__);
+  console.log('\\n=== State after Space ===');
+  console.log(JSON.stringify(playingState, null, 2));
+
+  console.log('\\n=== Console errors/warnings ===');
+  console.log(JSON.stringify(consoleMsgs, null, 2));
+
+  await browser.close();
+})();
+" 2>&1  2.3s
+  ┊ 💻 $         cd /work/tmnt-fighter && node -e "
+const { chromium } = require('playwright');
+(async () => {
+  const browser = await chromium.launch();
+  const page = await browser.newPage();
+  await page.goto('http://localhost:8080/', {waitUntil: 'domcontentloaded'});
+  await page.waitForTimeout(500);
+
+  // Start game
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(300);
+
+  // Get state - enemies should be spawned
+  let state = await page.evaluate(() => window.__GAME_STATE__);
+  console.log('=== After Start ===');
+  console.log('screen:', state.screen, 'enemiesAlive:', state.enemiesAlive);
+
+  // Attack rapidly and check score
+  for (let i = 0; i < 20; i++) {
+    await page.keyboard.press('Space');
+    await page.waitForTimeout(50);
+  }
+  await page.waitForTimeout(100);
+
+  state = await page.evaluate(() => window.__GAME_STATE__);
+  console.log('=== After Attacks ===');
+  console.log('screen:', state.screen, 'score:', state.score, 'enemiesAlive:', state.enemiesAlive, 'combo:', state.combo, 'health:', state.health, 'enemiesDefeated:', state.enemiesDefeated);
+
+  // Check pause
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(100);
+  state = await page.evaluate(() => window.__GAME_STATE__);
+  console.log('=== After Pause ===');
+  console.log('screen:', state.screen, 'isPaused:', state.isPaused);
+
+  // Resume
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(100);
+  state = await page.evaluate(() => window.__GAME_STATE__);
+  console.log('=== After Resume ===');
+  console.log('screen:', state.screen);
+
+  // Check game over by waiting for health to reach 0
+  // Actually, test 11 already verified this. Let me just check restart
+  // Let the auto-attack kill the player by waiting
+  await page.waitForTimeout(15000);
+  state = await page.evaluate(() => window.__GAME_STATE__);
+  console.log('=== After waiting (expect game over) ===');
+  console.log('screen:', state.screen, 'score:', state.score, 'health:', state.health);
+
+  if (state.screen === 'game_over') {
+    // Restart
+    await page.keyboard.press('Space');
+    await page.waitForTimeout(500);
+    state = await page.evaluate(() => window.__GAME_STATE__);
+    console.log('=== After Restart ===');
+    console.log('screen:', state.screen, 'score:', state.score, 'wave:', state.wave);
+  }
+
+  await browser.close();
+})();
+" 2>&1  19.5s
+  ┊ 📋 plan      4 task(s)  0.0s
+  ┊ 💻 $         ls -la /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/ 2>/dev/null || echo "no_handoffs_dir"  0.2s
+  ┊ 📖 read      /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/qa.md  0.8s
+  ┊ ✍️  write     /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/qa.md  0.7s
+  ┊ review diff
+a//work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/qa.md → b//work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/handoffs/qa.md
+@@ -1,76 +1,175 @@
+ # QA Verification Report — TMNT Fighter
+ 
+-**Status:** pass
+ **Date:** 2026-06-20
+-**Lane:** qa (wave 5)
+-**Reviewer Role:** QA Verifier
++**Lane:** qa (Wave 5)
++**Role:** QA Verifier
++**Verification Run:** Fresh independent run — no reuse of prior QA artifacts
+ 
+-## Test Results
++---
+ 
+-All 17 Playwright E2E tests executed. Results:
+-- **16 passed** (all game mechanics tests)
+-- **1 skipped** (test_keyboard_fallback — intentionally skipped, RED-phase artifact)
+-- **0 failures**
++## 1. Playwright E2E Test Results
+ 
+-Previously reported failing test (`test_attack_damages_enemy`) now passes consistently.
++All 17 tests executed via `npx playwright test --reporter list` against Chromium headless.
+ 
+-## Mechanic Verification
++| Outcome | Count | Details |
++|---------|-------|---------|
++| **Passed** | 16 | All game mechanics tests |
++| **Skipped** | 1 | `test_keyboard_fallback` — intentionally `test.skip(true, 'Camera API needs implementation')` in test file |
++| **Failed** | 0 | — |
+ 
+-| Mechanic | Status | Notes |
+-|----------|--------|-------|
+-| Page loads, canvas exists | PASS | Canvas renders, no console errors |
+-| Title screen | PASS | Title visible on load |
+-| Game start (Space) | PASS | Transitions to playing state |
+-| Enemy spawn (right side) | PASS | Enemies appear at x > 700 |
+-| Enemy movement (left) | PASS | Enemy x decreases over time |
+-| Attack reduces enemy HP | PASS | Enemy health decreases on attack |
+-| Enemy defeat + removal | PASS | HP=0 enemies removed after deadTimer |
+-| Score increments | PASS | Score increases on enemy defeat |
+-| Wave progression | PASS | Wave number increments after wave cleared |
+-| Player takes damage | PASS | Health decreases on enemy contact |
+-| Game over | PASS | Game over screen at 0 HP |
+-| Restart | PASS | Key press restarts from game over |
+-| Pause/unpause | PASS | Escape toggles pause |
+-| Combo system | PASS | Consecutive kills increment combo |
+-| Enemy limit (max 5) | PASS | No more than 5 enemies on screen |
+-| MediaPipe CDN load | PASS | CDN scripts load without error |
++### Individual Test Outcomes
+ 
+-## Game State Exposure
++| # | Test | Status | Time |
++|---|------|--------|------|
++| 1 | test_game_loads — page loads, canvas exists, no console errors | PASS | 1.8s |
++| 2 | test_title_screen — title screen visible on load | PASS | 0.9s |
++| 3 | test_game_starts_on_space — Space transitions to playing | PASS | 1.1s |
++| 4 | test_enemy_spawns — enemies appear from right after game starts | PASS | 1.4s |
++| 5 | test_enemy_moves_left — enemy x position decreases over frames | PASS | 2.5s |
++| 6 | test_attack_damages_enemy — attack key reduces enemy HP | PASS | 1.7s |
++| 7 | test_enemy_defeated_removed — enemy with 0 HP is removed | PASS | 1.6s |
++| 8 | test_score_increments — score updates on enemy defeat | PASS | 1.9s |
++| 9 | test_wave_progression — wave number increases after wave cleared | PASS | 2.1s |
++| 10 | test_player_takes_damage — health decreases on enemy contact | PASS | 1.6s |
++| 11 | test_game_over — game over screen appears at 0 HP | PASS | 3.9s |
++| 12 | test_restart — game restarts on key press after game over | PASS | 4.4s |
++| 13 | test_pause — Escape pauses/unpauses | PASS | 1.6s |
++| 14 | test_combo_system — consecutive kills increase combo counter | PASS | 2.0s |
++| 15 | test_enemy_limit — no more than 5 enemies on screen | PASS | 3.9s |
++| 16 | test_keyboard_fallback — game playable without camera | SKIP | — |
++| 17 | test_mediapipe_loads — MediaPipe scripts load without error | PASS | 2.9s |
+ 
+-`window.__GAME_STATE__` exposes:
+-- screen, score, wave, health, maxHealth
+-- enemiesAlive, enemiesDefeated, combo, isPaused
+-- cameraAvailable, gesture
+-- enemies[] (x, y, health per enemy)
+-- player (x, y, health)
++---
+ 
+… omitted 154 diff line(s) across 1 additional file(s)/section(s)
+  ┊ 📋 plan      4 task(s)  0.0s
+  ┊ ⚡ kanban_co   0.0s
+ ─  ⚕ Hermes  ───────────────────────────────────────────────────────────────── 
+                                                                                
+     QA Verification Complete — TMNT Fighter                                    
+                                                                                
+     Task t_11d1cb7f is done. Here's the summary:                               
+                                                                                
+     Tests: 16/16 passed, 1 skipped, 0 failed                                   
+     All 17 Playwright E2E tests executed. The only skip is                     
+     test_keyboard_fallback which is intentionally marked with                  
+     test.skip(true, 'Camera API needs implementation') in the test file —      
+     a known RED-phase artifact.                                                
+                                                                                
+     Acceptance Criteria: 9/9 verified                                          
+     Every mechanic works: game load, enemy spawn/movement, attack/damage,      
+     score tracking, wave progression, game over, restart, pause, combo         
+     system, enemy limit, and MediaPipe CDN integration.                        
+                                                                                
+     Game State: Full exposure via window.__GAME_STATE__                        
+     All fields confirmed: screen, score, wave, health, enemiesAlive,           
+     enemiesDefeated, combo, isPaused, cameraAvailable, enemies[],              
+     player{}. Game API (window.Game) available with all methods.               
+                                                                                
+     Architecture: 7/7 invariants confirmed                                     
+     game-2d-fighter, canvas-ui, camera-input, event-driven, game-loop,         
+     browser, mediapipe-cdn — all present and working.                          
+                                                                                
+     Engineering Simplicity: 7/7 checks passed                                  
+     No extra work, stdlib-first, justified dependencies, clean abstraction     
+     split, smallest-working-diff, tests-fit-risk.                              
+                                                                                
+     Console Errors: 0 unexpected                                               
+     Only expected infrastructure noise (favicon 404, MediaPipe CDN MIME        
+     issue in headless — both filtered by test suite).                          
+                                                                                
+     Verdict: PASS                                                              
+                                                                                
+     Report written to                                                          
+     /work/tmnt-fighter/.agent-flow-hermes/runs/2026-06-20-tmnt-fighter/han     
+     doffs/qa.md                                                                
+                                                                                
+ ────────────────────────────────────────────────────────────────────────────── 

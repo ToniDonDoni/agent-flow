@@ -1,0 +1,12 @@
+{
+  "name": "tmnt-fighter",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "dev": "python3 server.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0"
+  }
+}

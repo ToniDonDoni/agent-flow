@@ -1,0 +1,98 @@
+{
+  "schema_version": 2,
+  "budget": "release",
+  "architecture_contract_required": true,
+  "architecture_contract_independent": true,
+  "handoff_state_required": false,
+  "architecture_context": {
+    "product_context": ["game-2d-fighter"],
+    "application_surface": ["canvas-ui", "camera-input"],
+    "architecture_pattern": ["event-driven", "game-loop"],
+    "stack_runtime": ["browser", "mediapipe-cdn"],
+    "risk_gates": ["gesture-false-positive", "camera-permission", "browser-compat", "performance-60fps"],
+    "verification_gates": ["playwright-e2e", "visual-proof", "gesture-test"]
+  },
+  "engineering_simplicity_scope": {
+    "primary_surfaces": ["game-loop", "hand-tracking", "combat-system", "ui-canvas"],
+    "secondary_surfaces": ["e2e-tests", "package-config"],
+    "evidence": "checks/engineering-simplicity-scope.md"
+  },
+  "lanes": [
+    {
+      "lane_id": "spec",
+      "type": "architecture",
+      "role": "product-manager",
+      "execution_mode": "subagent",
+      "wave": 1,
+      "critical": true,
+      "allowed_paths": ["spec.md", "context.md", "*.md"],
+      "forbidden_paths": ["*.html", "*.js", "*.css", "tests/*"],
+      "handoff": "handoffs/spec.md",
+      "evidence": ["handoffs/spec.md", "artifacts/agents/product-manager/"]
+    },
+    {
+      "lane_id": "architecture",
+      "type": "architecture",
+      "role": "architect",
+      "execution_mode": "subagent",
+      "wave": 2,
+      "critical": true,
+      "allowed_paths": ["architecture.md", "*.md"],
+      "forbidden_paths": ["*.html", "*.js", "*.css", "tests/*"],
+      "handoff": "handoffs/architecture.md",
+      "evidence": ["handoffs/architecture.md", "handoffs/spec.md", "artifacts/agents/architect/"]
+    },
+    {
+      "lane_id": "red",
+      "type": "qa",
+      "role": "qa-verifier",
+      "execution_mode": "subagent",
+      "wave": 3,
+      "critical": true,
+      "allowed_paths": ["tests/*", "package.json"],
+      "forbidden_paths": ["index.html"],
+      "handoff": "handoffs/red.md",
+      "evidence": ["handoffs/red.md", "tests/game.spec.js", "package.json", "artifacts/agents/qa-verifier/"]
+    },
+    {
+      "lane_id": "green",
+      "type": "implementation",
+      "role": "typescript-worker",
+      "execution_mode": "subagent",
+      "wave": 4,
+      "critical": true,
+      "allowed_paths": ["index.html", "*.js", "*.css"],
+      "forbidden_paths": ["tests/*", "package.json"],
+      "handoff": "handoffs/green.md",
+      "evidence": ["handoffs/green.md", "index.html", "artifacts/agents/typescript-worker/"]
+    },
+    {
+      "lane_id": "qa",
+      "type": "qa",
+      "role": "qa-verifier",
+      "execution_mode": "subagent",
+      "wave": 5,
+      "critical": true,
+      "allowed_paths": ["tests/*", "index.html", "*.md"],
+      "forbidden_paths": [],
+      "handoff": "handoffs/qa.md",
+      "evidence": ["handoffs/qa.md", "checks/*", "artifacts/agents/qa-verifier/"]
+    },
+    {
+      "lane_id": "reviewer",
+      "type": "review",
+      "role": "reviewer",
+      "execution_mode": "subagent",
+      "wave": 6,
+      "critical": true,
+      "allowed_paths": ["*"],
+      "forbidden_paths": [],
+      "handoff": "handoffs/reviewer.md",
+      "evidence": ["handoffs/reviewer.md", "artifacts/agents/reviewer/"]
+    }
+  ],
+  "architecture_capabilities": {
+    "selected": ["browser-game-engine", "mediapipe-hand-tracking", "playwright-test-runner", "canvas-2d-rendering", "gesture-recognition"],
+    "notes": "Capabilities selected to cover all architecture context facets"
+  }
+}
